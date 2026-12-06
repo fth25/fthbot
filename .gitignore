@@ -5,3 +5,5 @@ data/*.db-shm
 data/*.db-wal
 *.log
 src.rar
+.env*
+!.env.example
